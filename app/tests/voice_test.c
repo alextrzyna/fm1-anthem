@@ -7,7 +7,16 @@
 static voice_t v;
 static preset_t p;
 static float L[NFFT + 8192], R[NFFT + 8192];
-static void run(uint32_t frames) { uint32_t k; for (k = 0; k < frames; k += 64) voice_render(&v, &p, L + k, R + k, 64); }
+/* (the first NFFT + 8192 frames are kept in L and R; a longer run's later frames are rendered and let go) */
+static void run(uint32_t frames)
+{
+    static float sl[64], sr[64];
+    uint32_t k;
+    for (k = 0; k < frames; k += 64) {
+        if (k + 64 <= NFFT + 8192) voice_render(&v, &p, L + k, R + k, 64);
+        else voice_render(&v, &p, sl, sr, 64);
+    }
+}
 static double rms_db(const float *x, uint32_t n) { double e = 0; uint32_t i; for (i = 0; i < n; i++) e += (double)x[i] * x[i]; return 10 * log10(e / n + 1e-30); }
 static void fresh(void) { voice_init(&v, RATE, 21, 13); preset_default(&p); }
 static double band_db(double lo, double hi) { double e = 0; int i; for (i = (int)(lo * NFFT / RATE); i < (int)(hi * NFFT / RATE) && i < NFFT / 2; i++) e += pow(10, mag[i] / 10); return 10 * log10(e + 1e-30); }
