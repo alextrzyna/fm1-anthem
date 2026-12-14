@@ -170,7 +170,10 @@ Every control is a controller, 0 to 127:
 
 ANTHEM, FLOOR and BLOOM can take turns on one FM-1 and each keeps what you saved in it. ANTHEM and FLOOR share one small saved block in a part of the FM-1's memory that BLOOM never uses, and each changes only its own half of it.
 
-Installing another firmware and coming back does not lose your sounds.
+Installing one of those and coming back does not lose your sounds.
+
+M-VAVE's own firmware is different. Putting it back on the FM-1 and then returning clears what was saved: your sounds
+here, and what BLOOM saved too. If you go back to M-VAVE's firmware, expect to start again afterwards.
 
 ## 9. Troubleshooting
 
