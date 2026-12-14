@@ -1,0 +1,6 @@
+# with no clock, the gate's bar begins with the first note after silence
+wait 1500
+midi 90 39 64
+wait 20
+expect gatestep 0
+midi 80 39 00

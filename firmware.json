@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "anthem",
+  "name": "ANTHEM",
+  "author": "Alex Trzyna",
+  "license": "MPL-2.0",
+  "tagline": "one supersaw voice with the whole FM-1 behind it",
+  "description": "ANTHEM is one monophonic supersaw voice for trance leads, with the whole FM-1 spent on it: layered banks of free-running saws, a sub and an air layer, a driven filter, and the chain a lead needs (widening, a tempo-synced gate and delay, a large reverb). Something else plays it: every control answers MIDI.",
+  "tags": ["synth"],
+  "install": "https://alextrzyna.github.io/fm1-anthem/install/",
+  "site": "https://alextrzyna.github.io/fm1-anthem/",
+  "source": "https://github.com/alextrzyna/fm1-anthem",
+  "screenshot": "docs/img/screen.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "second-core", "velocity", "pressure", "screen-reader"]
+  },
+  "credits": "Built on fm1-base by Charles Vestal and felucca-bsp by Hügelton Instruments."
+}

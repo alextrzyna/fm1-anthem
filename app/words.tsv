@@ -1,0 +1,58 @@
+# SPDX-License-Identifier: MPL-2.0
+# ANTHEM's words for a screen reader (fm1-reader): the text on the screen <TAB> what to say.
+# url: https://alextrzyna.github.io/fm1-anthem/words/
+ANTHEM	anthem
+PAGE MAIN	page: main
+PAGE ENVELOPE	page: envelope
+PAGE MOTION	page: motion
+PAGE EFFECTS	page: effects
+PAGE GATE	page: gate
+PAGE LAYERS	page: layers
+PRESET ANTHEM	sound: anthem
+PRESET GATED	sound: gated
+PRESET SWELL	sound: swell
+PRESET PLUCK	sound: pluck
+PRESET ACID	sound: acid
+PRESET DARK	sound: dark
+PRESET USER #	sound: user #
+SAVED USER #	saved as user #
+SAVE FAILED	save failed
+GLIDE #	glide #
+DETUNE #	detune #
+LAYERS #	layers #
+DRIVE #	drive #
+DELAY #	delay #
+FILTER ENV #	filter env #
+SUSTAIN #	sustain #
+FILTER ATTACK #	filter attack #
+FILTER DECAY #	filter decay #
+FILTER SUSTAIN #	filter sustain #
+FILTER RELEASE #	filter release #
+WIDTH #	width #
+SAW MIX #	saw mix #
+GLIDE ALWAYS #	glide always #
+RESONANCE #	resonance #
+RELEASE #	release #
+ATTACK #	attack #
+CUTOFF #	cutoff #
+DECAY #	decay #
+VIBRATO RATE #	vibrato rate #
+VIBRATO #	vibrato #
+OCTAVE DETUNE #	octave detune #
+OCTAVE #	octave #
+SUB #	sub #
+AIR #	air #
+HIGH-PASS #	high-pass #
+VELOCITY #	velocity #
+SPACE #	space #
+GATE PATTERN #	gate pattern #
+GATE #	gate #
+GATE RATE #	gate rate #
+DELAY REPEATS #	delay repeats #
+DELAY TIME #	delay time #
+REVERB SIZE #	reverb size #
+TEMPO #	tempo #
+BEND RANGE #	bend range #
+WHEEL VIBRATO #	wheel vibrato #
+PRESSURE FILTER #	pressure filter #
+PRESSURE VIBRATO #	pressure vibrato #

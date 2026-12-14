@@ -1,0 +1,24 @@
+# MIDI plays the voice and moves its controls; the keys play it too; the sound is recorded for the measuring
+master 4096
+wait 600
+wav midi.wav
+midi 90 39 64
+wait 400
+expect note 57
+midi B0 14 7F
+wait 50
+expect param0 127
+midi B0 4A 28
+wait 50
+expect param2 40
+midi B0 4A 64
+midi 90 40 64
+wait 400
+expect note 64
+midi 80 40 00
+wait 200
+expect note 57
+midi 80 39 00
+wait 600
+expect note -1
+wavstop

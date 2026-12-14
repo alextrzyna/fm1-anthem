@@ -1,0 +1,42 @@
+# the screen: the saws as waves in rows (DETUNE slides them, WIDTH spreads them, the filter rounds them), the gate's steps and the last-moved control follow the sound
+wait 600
+expect cloudlit 0
+expect gateon 0
+midi B0 14 00
+wait 250
+expect slide 0
+expect shown 20
+midi B0 14 7F
+wait 250
+expect slide 1
+midi B0 1E 00
+wait 250
+expect tall 0
+midi B0 1E 7F
+wait 250
+expect tall 1
+expect shown 30
+midi B0 15 00
+wait 250
+expect rows 7
+midi B0 15 7F
+wait 250
+expect rows 11
+midi B0 4A 00
+wait 250
+expect sharp 0
+midi B0 4A 7F
+wait 250
+expect sharp 1
+midi 90 39 64
+wait 300
+expect cloudlit 1
+midi B0 67 7F
+wait 250
+expect gateon 1
+turn K3 2
+wait 250
+expect shown 22
+midi 80 39 00
+wait 3000
+expect cloudlit 0

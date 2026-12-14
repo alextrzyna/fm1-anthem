@@ -1,0 +1,43 @@
+# PRESET steps through six sounds of ours and eight of the player's; SAVE keeps the sound as it is now in one of theirs
+wait 300
+expect preset 0
+turn PRESET 1
+wait 30
+expect preset 1
+expect param27 127
+turn PRESET -1
+wait 30
+expect preset 0
+expect param27 0
+expect dirty 0
+turn K1 5
+wait 50
+expect param0 58
+expect dirty 1
+tap SAVE
+wait 30
+expect preset 6
+expect dirty 0
+turn PRESET -6
+wait 30
+expect preset 0
+expect param0 48
+turn PRESET 6
+wait 30
+expect param0 58
+turn K1 5
+wait 50
+tap SAVE
+wait 30
+expect preset 6
+reboot
+wait 300
+expect preset 6
+expect param0 68
+turn PRESET 20
+wait 30
+expect preset 13
+expect param0 48
+turn PRESET -20
+wait 30
+expect preset 0

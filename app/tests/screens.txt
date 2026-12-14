@@ -1,0 +1,20 @@
+# The manual's screenshots
+wait 2600
+shot screen-ready.png
+midi 90 39 64
+turn K1 6
+wait 1400
+shot screen-playing.png
+midi B0 14 7F
+midi B0 4A 50
+midi B0 47 60
+midi B0 01 7F
+wait 520
+shot screen-wide.png
+midi B0 14 10
+midi B0 1E 00
+midi B0 15 00
+midi B0 67 7F
+wait 600
+shot screen-narrow.png
+midi 80 39 00

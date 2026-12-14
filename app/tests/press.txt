@@ -1,0 +1,17 @@
+# pressure (the channel's and a key's) and the wheel reach the voice over MIDI
+wait 600
+midi 90 39 64
+wait 50
+midi D0 50 00
+wait 30
+expect press 80
+midi A0 39 7F
+wait 30
+expect press 127
+midi B0 01 40
+wait 30
+expect wheel 64
+midi D0 00 00
+midi 80 39 00
+wait 30
+expect press 0

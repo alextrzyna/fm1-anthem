@@ -1,0 +1,14 @@
+# the knobs move the sound's main controls and say so
+wait 600
+turn K1 5
+wait 50
+expect param0 58
+turn K2 -10
+wait 50
+expect param2 80
+turn SELECT 100
+wait 50
+expect param1 127
+turn K3 -100
+wait 50
+expect param3 0

@@ -1,0 +1,13 @@
+{
+  "what": "One supersaw voice with the whole FM-1 behind it: four layers of free-running saws, a driven filter, a trance gate, a tempo delay and a large reverb. Six pages of knobs, fourteen sounds, every control a MIDI controller.",
+  "author": "Alex Trzyna",
+  "kinds": [
+    "synth"
+  ],
+  "video": "https://www.youtube.com/watch?v=cxl9iOLZhI8",
+  "play": "https://alextrzyna.github.io/fm1-anthem/emu/",
+  "cheat": "https://alextrzyna.github.io/fm1-anthem/manual/",
+  "image": "docs/img/screen.png",
+  "color": "#F0B23C",
+  "sounds": "none"
+}

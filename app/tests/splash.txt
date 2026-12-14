@@ -1,0 +1,23 @@
+# the boot screen: the name over rows of saw waves; they fan out and sharpen for two seconds, or until anything is touched
+wait 300
+expect splashrows 9
+expect splash_lit.0.20 0
+expect intro 1
+splashshot splash.png
+expect introname 1
+wait 800
+shot intro-mid.png
+wait 1500
+expect intro 0
+reboot
+wait 300
+expect intro 1
+midi 90 39 64
+wait 100
+expect intro 0
+midi 80 39 00
+reboot
+wait 300
+turn K1 1
+wait 100
+expect intro 0

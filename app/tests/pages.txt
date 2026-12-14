@@ -1,0 +1,42 @@
+# six buttons choose what the six knobs turn: HOME, ENV, LFO (motion), FX, ARP (the gate), EDIT (the layers)
+wait 300
+tap HOME
+wait 30
+expect page 0
+tap ENV
+wait 30
+expect page 1
+turn K1 5
+wait 50
+expect param8 15
+tap LFO
+wait 30
+expect page 2
+turn K1 10
+wait 50
+expect param35 20
+tap FX
+wait 30
+expect page 3
+tap ARP
+wait 30
+expect page 4
+turn K2 1
+wait 50
+expect param26 8
+turn K1 20
+wait 50
+expect param27 40
+tap EDIT
+wait 30
+expect page 5
+turn K4 -100
+wait 50
+expect param22 0
+shot page-layers.png
+tap HOME
+wait 30
+turn K1 5
+wait 50
+expect param0 58
+expect param8 15

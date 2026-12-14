@@ -1,0 +1,22 @@
+# ANTHEM's build settings (tools/build.py)
+name = "ANTHEM"
+id_prefix = "FM-1_2570"          # package identity (ANTHEM's own): dev builds end 00, releases XXYYZZ
+usb_manufacturer = "ANTHEM"
+usb_product = "ANTHEM FM-1"
+o2 = ["dsp/bank.c", "dsp/voice.c", "dsp/chain.c"]                        # the DSP units, as they appear
+words = "words.tsv"
+ble = false                    # no Bluetooth: its pairings would sit where the saved block is (app.h), and BLOOM has none either
+cpu2 = true                    # the second core: half the render
+cpu2_fallback = true           # and one core when it fails, not a restart
+# the site (tools/make_site.py, tools/publish_site.sh)
+tagline = "one supersaw voice with the whole FM-1 behind it"
+repo = "https://github.com/alextrzyna/fm1-anthem"
+licence = "MPL-2.0"
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp by Hügelton Instruments."
+# firmware.json, for firmware hubs (docs/FIRMWARE-JSON.md): the build writes it from these and the keys above
+author = "Alex Trzyna"
+description = "ANTHEM is one monophonic supersaw voice for trance leads, with the whole FM-1 spent on it: layered banks of free-running saws, a sub and an air layer, a driven filter, and the chain a lead needs (widening, a tempo-synced gate and delay, a large reverb). Something else plays it: every control answers MIDI."
+tags = ["synth"]
+install = "https://alextrzyna.github.io/fm1-anthem/install/"
+site = "https://alextrzyna.github.io/fm1-anthem/"
+screenshot = "docs/img/screen.png"   # for the hubs' cards: a square PNG, at least 240 x 240, in your repository
