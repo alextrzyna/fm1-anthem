@@ -1,17 +1,8 @@
 # SPDX-License-Identifier: MPL-2.0
-# A firmware's release: built from source on GitHub by the shared FM-1 builder, its packages signed with build
-# provenance, so the FM-1 Firmware Hub shows them as built from source. From fm1-base's template, as LOOM-8's;
-# after X0X's (charlesvestal/fm1-x0x#25, by Kerem Kilic) and Melodee's (keremimo/melodee 4f5fb6d).
-#
-# For a firmware laid out as fm1-base's template expects (the app in app/, fm1-base in base/ with felucca-bsp in
-# base/bsp/, ./build.sh running base/tools/build.py app, tests/run_tests.sh). Move this file to the repository's
-# root, as .github/workflows/release.yml. The lines a firmware changes are marked "# <- yours":
-#   - the concurrency group and the release title: the firmware's name (TEMPLATE)
-#   - pkg=template, twice (build and test): fm1.toml's name in lower case, which names the build's files
-#     (app/build/template.fwsc, template-X.Y.fwsc, template.bin, template-X.Y.rfm1)
-#   - any other assets beside the package, the app, the .rfm1 and firmware.json (LOOM-8's resource region, CTL-1's
-#     build without Bluetooth)
-#   - the tests: anything they need beside this repository (reference sources at fixed commits), or tests-block
+# ANTHEM's release: built from source on GitHub by the shared FM-1 builder (zvenson/fm1-build), its packages signed
+# with build provenance, so the FM-1 Firmware Hub shows them as built from source. From fm1-base's template.
+# A pushed tag vX.Y builds, tests, attests and publishes the release.
+
 name: Build and attest firmware
 
 on:
@@ -23,7 +14,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: template-release-${{ github.ref }}             # <- yours
+  group: anthem-release-${{ github.ref }}             # <- yours
   cancel-in-progress: false
 
 jobs:
@@ -65,7 +56,7 @@ jobs:
       tests-block: true
       build: |
         set -euo pipefail
-        pkg=template                                       # <- yours
+        pkg=anthem                                       # <- yours
         # the builder checks out without submodules: fm1-base (base/) and its felucca-bsp (base/bsp/), at the
         # commits this one links
         git submodule update --init --recursive
@@ -103,7 +94,7 @@ jobs:
         # <- yours: any other assets, into build/release-assets/
       test: |
         set -euo pipefail
-        pkg=template                                       # <- yours
+        pkg=anthem                                       # <- yours
         [ -f "app/build/$pkg.fwsc" ]
         # <- yours: anything the tests need beside this repository, fetched at fixed commits
         sh tests/run_tests.sh
