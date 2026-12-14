@@ -9,5 +9,6 @@
   "cheat": "https://alextrzyna.github.io/fm1-anthem/manual/",
   "image": "docs/img/screen.png",
   "color": "#F0B23C",
-  "sounds": "none"
+  "sounds": "none",
+  "verify": "hub-fb555d89"
 }
